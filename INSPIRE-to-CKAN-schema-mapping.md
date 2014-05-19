@@ -1,5 +1,3 @@
-https://docs.google.com/document/d/1PqFQfcECsDYfQxVVgc6RuR6beEYql13xUta9LxjyfX8/edit
-
 | Inspire                                                   | CKAN                                            |
 |-----------------------------------------------------------|-------------------------------------------------|
 | {Metadata} Contact Point   <ul><li>Organization name</li><li>Email</li></ul> |  <ul><li>[dataset] maintainer</li><li>[dataset] maintainer email</li></ul>  ?                            
