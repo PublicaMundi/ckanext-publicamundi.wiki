@@ -4,22 +4,20 @@
 |                                                           |
 | {Metadata} Date                                           | [dataset] metadata created/modified (automatic) |
 | {Metadata} language (closed vocab)                        | -                                               |
-| {Identification} Resource title                           | [dataset] title / [resource] name                         
+| {Identification} Resource title                           | [dataset] title                          
 |                                                          
-| {Identification} Identifier <ul><li>Code</li><li>Codespace</li></ul>                              | [dataset] id / [resource] id                                   |                            |
-| {Identification} Resource abstract                        | [dataset] notes / [resource] description                          |
-| {Identification} Resource locator                         | [dataset] url / [resource] url                                  |
+| {Identification} Identifier <ul><li>Code</li><li>Codespace</li></ul>                              | [dataset] id                                 |                            |
+| {Identification} Resource abstract                        | [dataset] notes                           |
+| {Identification} Resource locator                         | -                                  |
 | {Identification} Resource language (closed vocab)         | -                                               |
 | {Classification} Topic Category (closed vocab)            | [dataset] group                                 |
-| {Keyword} Keyword from Inspire data themes (closed vocab) | [dataset] tags                                  |
-| {Keyword} Keywords from repositories (closed vocab)       | [dataset] tags                                  |
-| {Keyword} Free keywords <ul><li>Value</li><li>Originating controlled vocabulary <ul><li>Title</li><li>Reference date</li><li>Date type (closed vocab)</li></ul></li></ul>                                  |  [dataset] tags (value)                                  |
+| {Keyword} Keywords                                        | [dataset] tags                                  |
 | {Geographic} Geographic bounding box                      | -                                               |
 | {Geographic} Countries (closed vocab)                     | -                                               |
 | {Temporal} Temporal Extent   <ul><li>Starting Date</li><li>Ending date</li></ul>                              | -                                               |
-| {Temporal} Date of creation                               | [resource] created                              |
+| {Temporal} Date of creation                               | -                              |
 | {Temporal} Date of publication                            | -                                               |
-| {Temporal} Date of last revision                          | [resource] last modified                        |
+| {Temporal} Date of last revision                          | -                        |
 | {Quality & Validity} Lineage                              | -                                               |
 | {Quality & Validity} Spatial resolution <ul><li>Equivalent scale</li><li>Resolution distance</li><li>Unit of measure</li></ul>                    | -                                               |
 | {Conformity} Conformity  <ul><li>Specifications</li><li>Date</li><li>Date type (closed vocab)</li><li>Degree (closed vocab)</li></ul>                                 | -                                               |
