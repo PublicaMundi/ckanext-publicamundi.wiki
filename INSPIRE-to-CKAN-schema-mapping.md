@@ -6,7 +6,7 @@
 | {Metadata} language (closed vocab)                        | -                                               |
 | {Identification} Resource title                           | [dataset] title                          
 |                                                          
-| {Identification} Identifier <ul><li>Code</li><li>Codespace</li></ul>                              | -                                |                            |
+| {Identification} Identifier <ul><li>Code</li><li>Codespace</li></ul>                              | [dataset] id                                |                            |
 | {Identification} Resource abstract                        | [dataset] notes                           |
 | {Identification} Resource locator                         | -                                  |
 | {Identification} Resource language (closed vocab)         | -                                               |
