@@ -10,10 +10,10 @@ Main menu bar:
 
 Buttons:
 * We will have three or four classes of buttons:
- - Ordinary [blue]
- - Delete-like [red]
- - Warning-like [yellow]
- - Submit [ green] (probably instead of a green button we will have an ordinary blue one which will be highlighted in another way (e.g. using a big, bar-like button))
+ - Ordinary (blue)
+ - Delete-like (red)
+ - Warning-like (orange)
+ - Submit (green?) (probably instead of a green button we will have an ordinary blue one which will be highlighted in another way (e.g. using a big, bar-like button))
 * Each button’s background is initially white with colored border and caption. When hovered colors are inverted (colored bg, white caption) 
 * Dataset buttons:
  - Should be ordinary buttons
