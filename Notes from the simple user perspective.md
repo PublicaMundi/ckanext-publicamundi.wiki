@@ -7,6 +7,6 @@
 
 
 * **On Datasets**:
- * When browsing to resource pages, the paths can be quite long and the the blue path bar at the top cannot accommodate them properly. E.g. see [this example](http://catalog.dev.publicamundi.eu/dataset/bathing-water-quality-2013/resource/924bd1a2-da22-48ec-ab5e-5be585f0d5be?inner_span=True). Perhaps only the first
+ * When browsing to resource pages, the paths can be quite long and the the blue path bar at the top cannot accommodate them properly. E.g. see [this example](http://catalog.dev.publicamundi.eu/dataset/bathing-water-quality-2013/resource/924bd1a2-da22-48ec-ab5e-5be585f0d5be?inner_span=True).
 
 
