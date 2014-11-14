@@ -5,5 +5,4 @@
 * **On Metadata**:
  * **Regarding tags/keywords**: There are two kind of keywords a publisher can add to a dataset:
    * Free text keywords/tags
-   * ss
-   * Keywords from dictionaries
+    * Keywords from dictionaries
