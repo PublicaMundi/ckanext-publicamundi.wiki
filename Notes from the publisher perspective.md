@@ -1,3 +1,7 @@
+# When a publisher is logged in the portal
+* 
+
+# When a publisher creates a dataset
 * **On Resources**:
  * We require from the publisher to explicitly state the nature of the resource (vector/raster) and to state its format. The first requirement is redundant since it can be inferred by the second one (the resource format statement).
  * The 'development.ini' file must have all popular resource formats.
