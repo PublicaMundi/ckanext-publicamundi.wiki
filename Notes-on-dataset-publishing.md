@@ -13,4 +13,4 @@
     * move basic field into “keywords” tab
     * input at “keywords” tab, view-only at basic fields 
 
- * **On temporal extent**: Could we use a different calendar allowing as to move through years instead of the current one allowing us to move through months? Sometimes a publisher must add metadata dating back to 2010 or earlier
+ * **On temporal extent**: Could we use a different calendar allowing as to move through years instead of the current one allowing us to move through months? Sometimes a publisher must add datasets dating back to 2010 or earlier
