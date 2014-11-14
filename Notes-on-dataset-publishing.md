@@ -3,4 +3,6 @@
  * The development.ini file must have all popular resource formats.
 
 * **On Metadata**:
- * Regarding tags:
+ * **Regarding tags/keywords**: There are two kind of keywords a publisher can add to a dataset:
+   * Free text keywords/tags
+   * Keywords from dictionaries
