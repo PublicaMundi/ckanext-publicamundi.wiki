@@ -3,7 +3,7 @@
  * The 'development.ini' file must have all popular resource formats.
 
 * **On Metadata**:
- * **Regarding tags/keywords**: There are two kind of keywords a publisher can add to a dataset:
+ * **On tags/keywords**: There are two kind of keywords a publisher can add to a dataset:
     * Free text keywords/tags
     * Keywords from dictionaries
 
@@ -12,3 +12,5 @@
     * just rename label at basic fields to "keywords"
     * move basic field into “keywords” tab
     * input at “keywords” tab, view-only at basic fields 
+
+ * **On temporal extent**: Could we use a different calendar allowing as to move through years instead of the current one allowing us to move through months? Sometimes a publisher must add metadata dating back to 2010 or earlier
