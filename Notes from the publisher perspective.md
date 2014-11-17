@@ -17,6 +17,8 @@
     * move basic field into “keywords” tab
     * input at “keywords” tab, view-only at basic fields 
 
+ * **On keywords' dictionaries**: Keywords in the drop down lists should be alphabetically sorted
+
  * **On temporal extent**: Could we use a different calendar allowing as to move through years instead of the current one allowing us to move through months? Sometimes a publisher must add datasets dating back to 2010 or earlier
 
 * **Adding a dataset to a group**: This currently, can only be done in a second step after a dataset is published (through the dataset view forms). Can we copy the "add to group" functionality to the "basic fields" of the "create dataset form"?
