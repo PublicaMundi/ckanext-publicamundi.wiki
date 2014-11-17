@@ -6,6 +6,9 @@
  * We require from the publisher to explicitly state the nature of the resource (vector/raster) and to state its format. The first requirement is redundant since it can be inferred by the second one (the resource format statement).
  * The 'development.ini' file must have all popular resource formats.
  * There is naturally an upload size limit. What are the alternatives we provide the publishers to upload a big size resource?
+ * **On recline**: 
+   * When a CSV data resource has big size (e.g. over 5Mb) recline gives us the following error: "_Could not load preview: DataProxy returned an error (Request Error: Backend did not respond after 10 seconds)_"
+    * Currently recline accepts only commas as delimiters. We have to be able to select the delimiter.
 
 * **On Metadata**:
  * **On tags/keywords**: There are two kind of keywords a publisher can add to a dataset:
