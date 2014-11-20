@@ -1,6 +1,7 @@
 * **On Resources**:
  * Preview is not working for the following formats: PDF, GML, XLSX, ODS
  * For some CKAN's reason format icons do not appear(e.g. KML)
+   * The reason is that the path to the gis icon file '_gis-resources-sprite-icons.png_' is wrong: It is the '...//:version:2014-11-14T11:12:24/:bundle:css/img/gis-resources-sprite-icons.png' path instead of the correct '.../:version:2014-11-14T11:12:24/img/gis-resources-sprite-icons.png'
  * If a resource name is too long it gets overlapped by its action buttons on the dataset view page
 
 [See the "bathing-water-quality-2013" example](http://catalog.dev.publicamundi.eu/dataset/bathing-water-quality-2013)
@@ -11,5 +12,3 @@
 
 
 * **On Group/Organization menus**: Maybe groups and organizations should be sorted by the number of dataset the contain (bigger groups/organizations top)
-
-
