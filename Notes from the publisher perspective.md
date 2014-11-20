@@ -3,6 +3,7 @@
 
 ## When a publisher creates a dataset
 * **On Resources**:
+ * CSS problem: When a user uses tab to navigate between the elements of a form, elements (e.g.) appear with the original ckan css.
  * We require from the publisher to explicitly state the nature of the resource (vector/raster) and to state its format. The first requirement is redundant since it can be inferred by the second one (the resource format statement).
  * The 'development.ini' file must have all popular resource formats.
  * There is naturally an upload size limit. What are the alternatives we provide the publishers to upload a big size resource?
