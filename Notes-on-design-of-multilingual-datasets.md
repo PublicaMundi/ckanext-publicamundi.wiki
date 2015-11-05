@@ -1,4 +1,4 @@
-## Notes on design of multilingual datasets
+Our modeling approach is as follows:
 
 ```python
 
