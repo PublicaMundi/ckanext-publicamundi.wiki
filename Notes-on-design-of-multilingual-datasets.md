@@ -14,7 +14,7 @@ class ITranslatableObject(IObject):
     def source_locale():
        '''Return locale in which source object is expressed'''
             
-    def translate_field(key, locale):
+    def translate_field(key, locale, value):
        '''Add a new translation in target locale for a given key. 
        This translation should live inside the context of this object.
        ''' 
