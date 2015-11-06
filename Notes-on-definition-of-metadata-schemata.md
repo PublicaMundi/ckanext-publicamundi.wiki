@@ -4,8 +4,6 @@ A simple solution could use named null adapters (i.e. named implementors) to `IM
 
 #### 1.a. Decorate your class
 
-A simple solution could use named null adapters (i.e. named implementors) to `IMetadata`:
-
 ```python
 
 ## Define schema ##
