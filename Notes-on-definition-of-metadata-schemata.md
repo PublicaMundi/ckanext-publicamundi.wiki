@@ -25,7 +25,8 @@ So, in this case, we just have to provide a proper `dataset_type` decorator:
 ```python
 def dataset_type(name):
     def decorate(cls):
-        # Register cls as a named null adapter for IMetadata
+        # a. Register cls as a named null adapter for IMetadata
+        # b. (optional) Store the dataset type as class attribute e.g. cls.__dataset_type__
         return cls 
     return decorate
 ```
